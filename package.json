@@ -1,7 +1,18 @@
 {
   "name": "todojs",
   "version": "0.1.0",
+  "description": "Спокойное пространство для ваших планов и задач.",
+  "author": "ToDo LifeStyle",
   "private": true,
+  "homepage": ".",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "web": "npm start",
+    "web:build": "npm run build"
+  },
   "dependencies": {
     "cra-template": "1.2.0",
     "python": "^0.0.4",
@@ -11,12 +22,7 @@
     "sass": "^1.83.4",
     "web-vitals": "^4.2.4"
   },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
+  "devDependencies": {},
   "eslintConfig": {
     "extends": [
       "react-app",
