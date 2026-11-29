@@ -12,6 +12,8 @@
     "eject": "react-scripts eject",
     "web": "npm start",
     "web:build": "npm run build"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
     "cra-template": "1.2.0",
