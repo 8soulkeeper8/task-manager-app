@@ -4,7 +4,7 @@
   "description": "Спокойное пространство для ваших планов и задач.",
   "author": "ToDo LifeStyle",
   "private": true,
-  "homepage": ".",
+  "homepage": "https://8soulkeeper8.github.io/task-manager-app",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
